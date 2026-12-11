@@ -35,7 +35,8 @@ export const Footer = (): JSX.Element => {
             gap: "$2",
           }}
         >
-          <Button
+          {
+          /*<Button
             className="instagram"
             type="circle"
             as="a"
@@ -53,6 +54,7 @@ export const Footer = (): JSX.Element => {
           >
             <FaFacebookF />
           </Button>
+          */}
           <Button
             className="linkedin"
             type="circle"
